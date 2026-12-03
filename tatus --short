@@ -1,0 +1,449 @@
+ 00_DU_LIEU_CHUNG/QUY_UOC_DU_LIEU.md                |     18 [31m-[m
+ 00_DU_LIEU_CHUNG/SHA256_DU_LIEU.txt                |      5 [31m-[m
+ 00_DU_LIEU_CHUNG/attack_mapping.csv                |     41 [31m-[m
+ .../data/processed/data_dictionary.csv             |     42 [31m-[m
+ .../data/processed/metadata_dictionary.csv         |      5 [31m-[m
+ 00_DU_LIEU_CHUNG/data/processed/test_clean.csv     |  22545 [31m----[m
+ 00_DU_LIEU_CHUNG/data/processed/train_clean.csv    | 125974 [31m-----------------[m
+ 00_DU_LIEU_CHUNG/preprocessing.py                  |    187 [31m-[m
+ 02_TASK_4/README_TASK4.md                          |     77 [31m-[m
+ 02_TASK_4/figures/task4_confusion_test.pdf         |    Bin [31m17096[m -> [32m0[m bytes
+ 02_TASK_4/figures/task4_confusion_test.png         |    Bin [31m40579[m -> [32m0[m bytes
+ 02_TASK_4/figures/task4_or_modelA.pdf              |    Bin [31m15930[m -> [32m0[m bytes
+ 02_TASK_4/figures/task4_or_modelA.png              |    Bin [31m42681[m -> [32m0[m bytes
+ 02_TASK_4/figures/task4_prob_hist_test.pdf         |    Bin [31m18670[m -> [32m0[m bytes
+ 02_TASK_4/figures/task4_prob_hist_test.png         |    Bin [31m26187[m -> [32m0[m bytes
+ 02_TASK_4/figures/task4_recall_by_category.pdf     |    Bin [31m17451[m -> [32m0[m bytes
+ 02_TASK_4/figures/task4_recall_by_category.png     |    Bin [31m23119[m -> [32m0[m bytes
+ 02_TASK_4/figures/task4_roc.pdf                    |    Bin [31m37006[m -> [32m0[m bytes
+ 02_TASK_4/figures/task4_roc.png                    |    Bin [31m56882[m -> [32m0[m bytes
+ 02_TASK_4/latex.zip                                |    Bin [31m274572[m -> [32m0[m bytes
+ 02_TASK_4/latex/config/preamble.tex                |     52 [31m-[m
+ 02_TASK_4/latex/figures/task2_boxplots.pdf         |    Bin [31m127754[m -> [32m0[m bytes
+ 02_TASK_4/latex/figures/task2_histograms.pdf       |    Bin [31m15850[m -> [32m0[m bytes
+ 02_TASK_4/latex/figures/task2_labels.pdf           |    Bin [31m12669[m -> [32m0[m bytes
+ 02_TASK_4/latex/figures/task4_confusion_test.pdf   |    Bin [31m18405[m -> [32m0[m bytes
+ 02_TASK_4/latex/figures/task4_or_modelA.pdf        |    Bin [31m17433[m -> [32m0[m bytes
+ 02_TASK_4/latex/figures/task4_prob_hist_test.pdf   |    Bin [31m19068[m -> [32m0[m bytes
+ .../latex/figures/task4_recall_by_category.pdf     |    Bin [31m18890[m -> [32m0[m bytes
+ 02_TASK_4/latex/figures/task4_roc.pdf              |    Bin [31m38225[m -> [32m0[m bytes
+ 02_TASK_4/latex/frontmatter/contributions.tex      |      1 [31m-[m
+ 02_TASK_4/latex/frontmatter/titlepage.tex          |     23 [31m-[m
+ 02_TASK_4/latex/latexmkrc                          |      3 [31m-[m
+ 02_TASK_4/latex/main.tex                           |     50 [31m-[m
+ 02_TASK_4/latex/main_task4.tex                     |     51 [31m-[m
+ 02_TASK_4/latex/parts/01_task1_dat_van_de.tex      |     13 [31m-[m
+ .../latex/parts/02_task1_gioi_thieu_du_lieu.tex    |     63 [31m-[m
+ 02_TASK_4/latex/parts/02_task2_tien_xu_ly.tex      |     84 [31m-[m
+ .../latex/parts/03_task1_phuong_phap_chung.tex     |      7 [31m-[m
+ 02_TASK_4/latex/parts/03_task31_pearson.tex        |      4 [31m-[m
+ 02_TASK_4/latex/parts/03_task32_wilson.tex         |      4 [31m-[m
+ 02_TASK_4/latex/parts/03_task33_anova.tex          |      4 [31m-[m
+ 02_TASK_4/latex/parts/03_task34_chi_square.tex     |      4 [31m-[m
+ 02_TASK_4/latex/parts/03_task4_logistic.tex        |     89 [31m-[m
+ 02_TASK_4/latex/parts/04_task2_thong_ke_mo_ta.tex  |    121 [31m-[m
+ 02_TASK_4/latex/parts/04_task31_pearson.tex        |      4 [31m-[m
+ 02_TASK_4/latex/parts/04_task32_wilson.tex         |      4 [31m-[m
+ 02_TASK_4/latex/parts/04_task33_anova.tex          |      4 [31m-[m
+ 02_TASK_4/latex/parts/04_task34_chi_square.tex     |      4 [31m-[m
+ 02_TASK_4/latex/parts/04_task4_logistic.tex        |    292 [31m-[m
+ 02_TASK_4/latex/parts/04_task5_thao_luan_chung.tex |      7 [31m-[m
+ 02_TASK_4/latex/parts/05_task5_ket_luan.tex        |      7 [31m-[m
+ 02_TASK_4/latex/references.tex                     |     81 [31m-[m
+ 02_TASK_4/outputs/accuracy_by_difficulty.csv       |      5 [31m-[m
+ 02_TASK_4/outputs/coefficients_modelA.csv          |     13 [31m-[m
+ 02_TASK_4/outputs/coefficients_modelB.csv          |    122 [31m-[m
+ 02_TASK_4/outputs/cv_results_modelB.csv            |      7 [31m-[m
+ 02_TASK_4/outputs/fp_by_flag.csv                   |      7 [31m-[m
+ 02_TASK_4/outputs/fp_by_service.csv                |     13 [31m-[m
+ 02_TASK_4/outputs/high_corr_pairs_train.csv        |     10 [31m-[m
+ 02_TASK_4/outputs/metrics.csv                      |      5 [31m-[m
+ 02_TASK_4/outputs/missed_by_attack_name.csv        |     38 [31m-[m
+ 02_TASK_4/outputs/recall_by_category.csv           |     11 [31m-[m
+ 02_TASK_4/outputs/recall_seen_vs_unseen.csv        |      3 [31m-[m
+ 02_TASK_4/outputs/run_log.txt                      |    196 [31m-[m
+ 02_TASK_4/outputs/summary.json                     |     54 [31m-[m
+ 02_TASK_4/outputs/vif_modelA.csv                   |     12 [31m-[m
+ 02_TASK_4/requirements.txt                         |      6 [31m-[m
+ 02_TASK_4/task4_logistic.py                        |    503 [31m-[m
+ 03_TASK_3/3.1.1_Pearson/README.md                  |    188 [31m-[m
+ .../outputs/high_correlation_pairs.csv             |     11 [31m-[m
+ .../3.1.1_Pearson/outputs/pearson_heatmap.png      |    Bin [31m488012[m -> [32m0[m bytes
+ 03_TASK_3/3.1.1_Pearson/outputs/pearson_matrix.csv |     38 [31m-[m
+ 03_TASK_3/3.1.1_Pearson/pearson_correlation.py     |    227 [31m-[m
+ 03_TASK_3/3.1.1_Pearson/pearson_report_full.pdf    |    Bin [31m610742[m -> [32m0[m bytes
+ 03_TASK_3/3.1.1_Pearson/pearson_report_full.tex    |    175 [31m-[m
+ 03_TASK_3/3.1.1_Pearson/references.bib             |      8 [31m-[m
+ 03_TASK_3/3.1.2/README.md                          |     25 [31m-[m
+ 03_TASK_3/3.1.2/outputs/pearson_checks.json        |     17 [31m-[m
+ .../3.1.2/outputs/pearson_root_sensitivity.csv     |      3 [31m-[m
+ 03_TASK_3/3.1.2/outputs/pearson_root_table.tex     |     14 [31m-[m
+ .../3.1.2/outputs/pearson_root_table_rows.tex      |      2 [31m-[m
+ 03_TASK_3/3.1.2/outputs/pearson_selected_tests.csv |     10 [31m-[m
+ 03_TASK_3/3.1.2/outputs/pearson_test_table.tex     |     23 [31m-[m
+ .../3.1.2/outputs/pearson_test_table_rows.tex      |      9 [31m-[m
+ 03_TASK_3/3.1.2/requirements.txt                   |      3 [31m-[m
+ 03_TASK_3/3.1.2/src/pearson_hypothesis_tests.py    |    248 [31m-[m
+ ...g nhi\341\273\207m v\341\273\245 BTL XSTK.xlsx" |    Bin [31m10469[m -> [32m0[m bytes
+ Final_2011/.gitignore                              |     20 [31m-[m
+ Final_2011/README.md                               |     79 [31m-[m
+ Final_2011/code/data/SHA256_DU_LIEU.txt            |      5 [31m-[m
+ Final_2011/code/data/attack_mapping.csv            |     41 [31m-[m
+ Final_2011/code/data/data_dictionary.csv           |     42 [31m-[m
+ Final_2011/code/data/metadata_dictionary.csv       |      5 [31m-[m
+ Final_2011/code/data/raw/KDDTest+.txt              |  22544 [31m----[m
+ Final_2011/code/data/raw/KDDTrain+.arff            | 126017 [31m------------------[m
+ Final_2011/code/data/raw/KDDTrain+.txt             | 125973 [31m-----------------[m
+ Final_2011/code/data/raw/README.txt                |      9 [31m-[m
+ Final_2011/code/data/test_clean.csv                |  22545 [31m----[m
+ Final_2011/code/data/train_clean.csv               | 125974 [31m-----------------[m
+ Final_2011/code/preprocessing.py                   |    184 [31m-[m
+ Final_2011/code/task31_pearson/README.md           |    188 [31m-[m
+ .../code/task31_pearson/hypothesis_tests/README.md |     25 [31m-[m
+ .../hypothesis_tests/pearson_checks.json           |     17 [31m-[m
+ .../hypothesis_tests/pearson_hypothesis_tests.py   |    248 [31m-[m
+ .../hypothesis_tests/pearson_root_sensitivity.csv  |      3 [31m-[m
+ .../hypothesis_tests/pearson_selected_tests.csv    |     10 [31m-[m
+ .../hypothesis_tests/requirements.txt              |      3 [31m-[m
+ .../outputs_pearson/high_correlation_pairs.csv     |     11 [31m-[m
+ .../outputs_pearson/pearson_heatmap.png            |    Bin [31m488012[m -> [32m0[m bytes
+ .../outputs_pearson/pearson_matrix.csv             |     38 [31m-[m
+ .../code/task31_pearson/pearson_correlation.py     |    227 [31m-[m
+ Final_2011/code/task32_33_wilson_anova/README.md   |     83 [31m-[m
+ .../task32_33_wilson_anova/anova_analysis.ipynb    |    171 [31m-[m
+ .../code/task32_33_wilson_anova/anova_utils.py     |    922 [31m-[m
+ .../code/task32_33_wilson_anova/report_assets.py   |    171 [31m-[m
+ .../results/anova_results.csv                      |      5 [31m-[m
+ .../results/assumption_checks.csv                  |     29 [31m-[m
+ .../results/data_validation.csv                    |      9 [31m-[m
+ .../results/descriptive_statistics.csv             |     21 [31m-[m
+ .../results/duration_positive_analysis.csv         |      2 [31m-[m
+ .../results/duration_zero_analysis.csv             |      6 [31m-[m
+ .../results/feature_comparison.csv                 |      5 [31m-[m
+ .../results/figure_captions.csv                    |     25 [31m-[m
+ .../results/interpretation.md                      |     68 [31m-[m
+ .../results/posthoc_results.csv                    |     41 [31m-[m
+ .../results/sensitivity_analysis.csv               |      9 [31m-[m
+ .../results/summary_results.csv                    |      5 [31m-[m
+ .../code/task32_33_wilson_anova/run_analysis.ps1   |     39 [31m-[m
+ .../task32_33_wilson_anova/test_anova_utils.py     |     70 [31m-[m
+ .../task34_heatmap_residuals_protocol_type.pdf     |    Bin [31m27211[m -> [32m0[m bytes
+ .../ket_qua/protocol_type_expected.csv             |      4 [31m-[m
+ .../ket_qua/protocol_type_observed.csv             |      4 [31m-[m
+ .../ket_qua/protocol_type_residuals.csv            |      4 [31m-[m
+ Final_2011/code/task34_chi_square/requirements.txt |      6 [31m-[m
+ .../code/task34_chi_square/task34_chi_square.py    |    114 [31m-[m
+ Final_2011/code/task35_hai_mau/README.md           |     54 [31m-[m
+ Final_2011/code/task35_hai_mau/execute_notebook.py |     38 [31m-[m
+ Final_2011/code/task35_hai_mau/requirements.txt    |     10 [31m-[m
+ .../task35_hai_mau/results/assumption_checks.csv   |      4 [31m-[m
+ .../task35_hai_mau/results/data_validation.csv     |     18 [31m-[m
+ .../results/descriptive_statistics.csv             |      7 [31m-[m
+ .../code/task35_hai_mau/results/effect_sizes.csv   |      4 [31m-[m
+ .../task35_hai_mau/results/figure_captions.csv     |     18 [31m-[m
+ .../code/task35_hai_mau/results/interpretation.md  |     38 [31m-[m
+ .../code/task35_hai_mau/results/run_manifest.json  |     18 [31m-[m
+ .../results/sensitivity_analysis.csv               |      7 [31m-[m
+ .../task35_hai_mau/results/summary_results.csv     |      4 [31m-[m
+ .../task35_hai_mau/results/two_sample_results.csv  |      4 [31m-[m
+ Final_2011/code/task35_hai_mau/run_analysis.ps1    |     28 [31m-[m
+ .../code/task35_hai_mau/test_two_sample_utils.py   |     40 [31m-[m
+ .../code/task35_hai_mau/two_sample_analysis.ipynb  |   2818 [31m-[m
+ Final_2011/code/task35_hai_mau/two_sample_utils.py |    654 [31m-[m
+ Final_2011/code/task4_logistic/README_TASK4.md     |     79 [31m-[m
+ .../outputs/accuracy_by_difficulty.csv             |      5 [31m-[m
+ .../task4_logistic/outputs/coefficients_modelA.csv |     13 [31m-[m
+ .../task4_logistic/outputs/coefficients_modelB.csv |    122 [31m-[m
+ .../task4_logistic/outputs/cv_results_modelB.csv   |      7 [31m-[m
+ .../code/task4_logistic/outputs/fp_by_flag.csv     |      7 [31m-[m
+ .../code/task4_logistic/outputs/fp_by_service.csv  |     13 [31m-[m
+ .../outputs/high_corr_pairs_train.csv              |     10 [31m-[m
+ Final_2011/code/task4_logistic/outputs/metrics.csv |      5 [31m-[m
+ .../outputs/missed_by_attack_name.csv              |     38 [31m-[m
+ .../task4_logistic/outputs/recall_by_category.csv  |     11 [31m-[m
+ .../outputs/recall_seen_vs_unseen.csv              |      3 [31m-[m
+ Final_2011/code/task4_logistic/outputs/run_log.txt |    196 [31m-[m
+ .../code/task4_logistic/outputs/summary.json       |     54 [31m-[m
+ .../code/task4_logistic/outputs/vif_modelA.csv     |     12 [31m-[m
+ Final_2011/code/task4_logistic/requirements.txt    |      6 [31m-[m
+ Final_2011/code/task4_logistic/task4_logistic.py   |    503 [31m-[m
+ Final_2011/latex/bib/task1.bib                     |     23 [31m-[m
+ Final_2011/latex/bib/task2.bib                     |     43 [31m-[m
+ Final_2011/latex/bib/task31.bib                    |      2 [31m-[m
+ Final_2011/latex/bib/task32.bib                    |      1 [31m-[m
+ Final_2011/latex/bib/task33.bib                    |      1 [31m-[m
+ Final_2011/latex/bib/task34.bib                    |     39 [31m-[m
+ Final_2011/latex/bib/task4.bib                     |     66 [31m-[m
+ Final_2011/latex/bib/task5.bib                     |      1 [31m-[m
+ Final_2011/latex/config/preamble.tex               |     82 [31m-[m
+ Final_2011/latex/config/vn-listings.tex            |      4 [31m-[m
+ Final_2011/latex/figures/README.txt                |      1 [31m-[m
+ Final_2011/latex/figures/task2_boxplots.pdf        |    Bin [31m127754[m -> [32m0[m bytes
+ Final_2011/latex/figures/task2_histograms.pdf      |    Bin [31m15850[m -> [32m0[m bytes
+ Final_2011/latex/figures/task2_labels.pdf          |    Bin [31m12669[m -> [32m0[m bytes
+ .../latex/figures/task31_pearson_heatmap.png       |    Bin [31m323646[m -> [32m0[m bytes
+ .../figures/task32_wilson_95ci_five_groups.pdf     |    Bin [31m26506[m -> [32m0[m bytes
+ .../figures/task33_anova_ecdf_four_features.pdf    |    Bin [31m48860[m -> [32m0[m bytes
+ .../latex/figures/task33_duration_zero_wilson.pdf  |    Bin [31m22119[m -> [32m0[m bytes
+ .../latex/figures/task33_games_howell_heatmaps.pdf |    Bin [31m31164[m -> [32m0[m bytes
+ .../latex/figures/task33_qq_log_features.pdf       |    Bin [31m71788[m -> [32m0[m bytes
+ .../task34_heatmap_residuals_protocol_type.pdf     |    Bin [31m85164[m -> [32m0[m bytes
+ .../latex/figures/task35_effect_size_forest.png    |    Bin [31m87646[m -> [32m0[m bytes
+ .../figures/task35_mean_difference_forest.png      |    Bin [31m123738[m -> [32m0[m bytes
+ Final_2011/latex/figures/task35_qq_count.png       |    Bin [31m199061[m -> [32m0[m bytes
+ .../latex/figures/task35_qq_srv_rerror_rate.png    |    Bin [31m189893[m -> [32m0[m bytes
+ .../latex/figures/task35_qq_srv_serror_rate.png    |    Bin [31m167140[m -> [32m0[m bytes
+ Final_2011/latex/figures/task4_confusion_test.pdf  |    Bin [31m18405[m -> [32m0[m bytes
+ Final_2011/latex/figures/task4_or_modelA.pdf       |    Bin [31m17433[m -> [32m0[m bytes
+ Final_2011/latex/figures/task4_prob_hist_test.pdf  |    Bin [31m19068[m -> [32m0[m bytes
+ .../latex/figures/task4_recall_by_category.pdf     |    Bin [31m18890[m -> [32m0[m bytes
+ Final_2011/latex/figures/task4_roc.pdf             |    Bin [31m38225[m -> [32m0[m bytes
+ Final_2011/latex/frontmatter/contributions.tex     |     24 [31m-[m
+ Final_2011/latex/frontmatter/titlepage.tex         |     35 [31m-[m
+ Final_2011/latex/latexmkrc                         |      3 [31m-[m
+ Final_2011/latex/main.pdf                          |    Bin [31m1971084[m -> [32m0[m bytes
+ Final_2011/latex/main.tex                          |     52 [31m-[m
+ Final_2011/latex/parts/01_task1_dat_van_de.tex     |     79 [31m-[m
+ .../latex/parts/02_task1_gioi_thieu_du_lieu.tex    |     69 [31m-[m
+ Final_2011/latex/parts/02_task2_tien_xu_ly.tex     |     33 [31m-[m
+ .../latex/parts/03_task1_phuong_phap_chung.tex     |    347 [31m-[m
+ Final_2011/latex/parts/03_task31_pearson.tex       |     69 [31m-[m
+ Final_2011/latex/parts/03_task32_wilson.tex        |     42 [31m-[m
+ Final_2011/latex/parts/03_task33_anova.tex         |     88 [31m-[m
+ Final_2011/latex/parts/03_task34_chi_square.tex    |     63 [31m-[m
+ Final_2011/latex/parts/03_task35_hai_mau.tex       |    162 [31m-[m
+ Final_2011/latex/parts/03_task4_logistic.tex       |     94 [31m-[m
+ Final_2011/latex/parts/04_task2_thong_ke_mo_ta.tex |     46 [31m-[m
+ Final_2011/latex/parts/04_task31_pearson.tex       |    109 [31m-[m
+ Final_2011/latex/parts/04_task32_wilson.tex        |     30 [31m-[m
+ Final_2011/latex/parts/04_task33_anova.tex         |    160 [31m-[m
+ Final_2011/latex/parts/04_task34_chi_square.tex    |     35 [31m-[m
+ Final_2011/latex/parts/04_task35_hai_mau.tex       |    184 [31m-[m
+ Final_2011/latex/parts/04_task4_logistic.tex       |    126 [31m-[m
+ .../latex/parts/04_task5_thao_luan_chung.tex       |     66 [31m-[m
+ Final_2011/latex/parts/05_task5_ket_luan.tex       |     44 [31m-[m
+ Final_2011/latex/parts/97_phu_luc_tep_kem_theo.tex |     30 [31m-[m
+ Final_2011/latex/parts/98_phu_luc_bang_so_lieu.tex |    566 [31m-[m
+ Final_2011/latex/previews/task1.tex                |     12 [31m-[m
+ Final_2011/latex/previews/task2.tex                |     10 [31m-[m
+ Final_2011/latex/previews/task31.tex               |     10 [31m-[m
+ Final_2011/latex/previews/task32.tex               |     10 [31m-[m
+ Final_2011/latex/previews/task33.tex               |     10 [31m-[m
+ Final_2011/latex/previews/task34.tex               |     10 [31m-[m
+ Final_2011/latex/previews/task35.tex               |     10 [31m-[m
+ Final_2011/latex/previews/task4.tex                |     10 [31m-[m
+ Final_2011/latex/previews/task5.tex                |     10 [31m-[m
+ Final_2011/latex/tables/README.txt                 |      1 [31m-[m
+ Latex/CHUONG1+CHUONG3.1+3.2.rar                    |    Bin [31m579065[m -> [32m0[m bytes
+ Latex/LATEX_TASK2_(2.1-2.7+4.1-4.2).zip            |    Bin [31m176321[m -> [32m0[m bytes
+ Latex/LATEX_TASK3.1_(3.3+4.3).zip                  |    Bin [31m241668[m -> [32m0[m bytes
+ Latex/README.md                                    |      1 [31m-[m
+ TASK 3.2 + 3.3/Code/README.md                      |     83 [31m-[m
+ .../Code/__pycache__/anova_utils.cpython-310.pyc   |    Bin [31m31650[m -> [32m0[m bytes
+ .../Code/__pycache__/report_assets.cpython-310.pyc |    Bin [31m6950[m -> [32m0[m bytes
+ .../__pycache__/test_anova_utils.cpython-310.pyc   |    Bin [31m3200[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Code/anova_analysis.ipynb           |    171 [31m-[m
+ TASK 3.2 + 3.3/Code/anova_utils.py                 |    929 [31m-[m
+ .../Code/figures/count/01_boxplot_original.pdf     |    Bin [31m18290[m -> [32m0[m bytes
+ .../Code/figures/count/01_boxplot_original.png     |    Bin [31m88092[m -> [32m0[m bytes
+ .../Code/figures/count/02_boxplot_log1p.pdf        |    Bin [31m18776[m -> [32m0[m bytes
+ .../Code/figures/count/02_boxplot_log1p.png        |    Bin [31m66765[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Code/figures/count/03_mean_ci95.pdf |    Bin [31m22918[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Code/figures/count/03_mean_ci95.png |    Bin [31m112954[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Code/figures/count/04_ecdf.pdf      |    Bin [31m36966[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Code/figures/count/04_ecdf.png      |    Bin [31m147514[m -> [32m0[m bytes
+ .../Code/figures/count/05_qq_diagnostics.pdf       |    Bin [31m42421[m -> [32m0[m bytes
+ .../Code/figures/count/05_qq_diagnostics.png       |    Bin [31m200189[m -> [32m0[m bytes
+ .../Code/figures/count/06_posthoc_heatmap.pdf      |    Bin [31m26712[m -> [32m0[m bytes
+ .../Code/figures/count/06_posthoc_heatmap.png      |    Bin [31m176089[m -> [32m0[m bytes
+ .../Code/figures/duration/01_boxplot_original.pdf  |    Bin [31m18334[m -> [32m0[m bytes
+ .../Code/figures/duration/01_boxplot_original.png  |    Bin [31m85708[m -> [32m0[m bytes
+ .../Code/figures/duration/02_boxplot_log1p.pdf     |    Bin [31m18694[m -> [32m0[m bytes
+ .../Code/figures/duration/02_boxplot_log1p.png     |    Bin [31m67311[m -> [32m0[m bytes
+ .../Code/figures/duration/03_mean_ci95.pdf         |    Bin [31m22344[m -> [32m0[m bytes
+ .../Code/figures/duration/03_mean_ci95.png         |    Bin [31m105059[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Code/figures/duration/04_ecdf.pdf   |    Bin [31m25163[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Code/figures/duration/04_ecdf.png   |    Bin [31m99639[m -> [32m0[m bytes
+ .../Code/figures/duration/05_qq_diagnostics.pdf    |    Bin [31m43335[m -> [32m0[m bytes
+ .../Code/figures/duration/05_qq_diagnostics.png    |    Bin [31m194181[m -> [32m0[m bytes
+ .../Code/figures/duration/06_posthoc_heatmap.pdf   |    Bin [31m27021[m -> [32m0[m bytes
+ .../Code/figures/duration/06_posthoc_heatmap.png   |    Bin [31m191483[m -> [32m0[m bytes
+ .../Code/figures/duration/07_zero_proportion.pdf   |    Bin [31m22797[m -> [32m0[m bytes
+ .../Code/figures/duration/07_zero_proportion.png   |    Bin [31m94711[m -> [32m0[m bytes
+ .../figures/report/anova_ecdf_four_features.pdf    |    Bin [31m48860[m -> [32m0[m bytes
+ .../figures/report/anova_ecdf_four_features.png    |    Bin [31m258393[m -> [32m0[m bytes
+ .../Code/figures/report/duration_zero_wilson.pdf   |    Bin [31m22119[m -> [32m0[m bytes
+ .../Code/figures/report/duration_zero_wilson.png   |    Bin [31m92149[m -> [32m0[m bytes
+ .../Code/figures/report/games_howell_heatmaps.pdf  |    Bin [31m31164[m -> [32m0[m bytes
+ .../Code/figures/report/games_howell_heatmaps.png  |    Bin [31m283337[m -> [32m0[m bytes
+ .../Code/figures/report/qq_log_features.pdf        |    Bin [31m71788[m -> [32m0[m bytes
+ .../Code/figures/report/qq_log_features.png        |    Bin [31m346721[m -> [32m0[m bytes
+ .../figures/report/wilson_95ci_five_groups.pdf     |    Bin [31m26506[m -> [32m0[m bytes
+ .../figures/report/wilson_95ci_five_groups.png     |    Bin [31m123871[m -> [32m0[m bytes
+ .../figures/serror_rate/01_boxplot_original.pdf    |    Bin [31m19379[m -> [32m0[m bytes
+ .../figures/serror_rate/01_boxplot_original.png    |    Bin [31m78932[m -> [32m0[m bytes
+ .../Code/figures/serror_rate/03_mean_ci95.pdf      |    Bin [31m23176[m -> [32m0[m bytes
+ .../Code/figures/serror_rate/03_mean_ci95.png      |    Bin [31m103421[m -> [32m0[m bytes
+ .../Code/figures/serror_rate/04_ecdf.pdf           |    Bin [31m20725[m -> [32m0[m bytes
+ .../Code/figures/serror_rate/04_ecdf.png           |    Bin [31m91339[m -> [32m0[m bytes
+ .../Code/figures/serror_rate/05_qq_diagnostics.pdf |    Bin [31m41820[m -> [32m0[m bytes
+ .../Code/figures/serror_rate/05_qq_diagnostics.png |    Bin [31m198865[m -> [32m0[m bytes
+ .../figures/serror_rate/06_posthoc_heatmap.pdf     |    Bin [31m26953[m -> [32m0[m bytes
+ .../figures/serror_rate/06_posthoc_heatmap.png     |    Bin [31m187970[m -> [32m0[m bytes
+ .../Code/figures/src_bytes/01_boxplot_original.pdf |    Bin [31m19514[m -> [32m0[m bytes
+ .../Code/figures/src_bytes/01_boxplot_original.png |    Bin [31m94036[m -> [32m0[m bytes
+ .../Code/figures/src_bytes/02_boxplot_log1p.pdf    |    Bin [31m19447[m -> [32m0[m bytes
+ .../Code/figures/src_bytes/02_boxplot_log1p.png    |    Bin [31m71444[m -> [32m0[m bytes
+ .../Code/figures/src_bytes/03_mean_ci95.pdf        |    Bin [31m23571[m -> [32m0[m bytes
+ .../Code/figures/src_bytes/03_mean_ci95.png        |    Bin [31m106249[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Code/figures/src_bytes/04_ecdf.pdf  |    Bin [31m30129[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Code/figures/src_bytes/04_ecdf.png  |    Bin [31m110113[m -> [32m0[m bytes
+ .../Code/figures/src_bytes/05_qq_diagnostics.pdf   |    Bin [31m46360[m -> [32m0[m bytes
+ .../Code/figures/src_bytes/05_qq_diagnostics.png   |    Bin [31m199211[m -> [32m0[m bytes
+ .../Code/figures/src_bytes/06_posthoc_heatmap.pdf  |    Bin [31m27016[m -> [32m0[m bytes
+ .../Code/figures/src_bytes/06_posthoc_heatmap.png  |    Bin [31m191359[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Code/report_assets.py               |    170 [31m-[m
+ TASK 3.2 + 3.3/Code/results/anova_results.csv      |      5 [31m-[m
+ TASK 3.2 + 3.3/Code/results/assumption_checks.csv  |     29 [31m-[m
+ TASK 3.2 + 3.3/Code/results/data_validation.csv    |      9 [31m-[m
+ .../Code/results/descriptive_statistics.csv        |     21 [31m-[m
+ .../Code/results/duration_positive_analysis.csv    |      2 [31m-[m
+ .../Code/results/duration_zero_analysis.csv        |      6 [31m-[m
+ TASK 3.2 + 3.3/Code/results/feature_comparison.csv |      5 [31m-[m
+ TASK 3.2 + 3.3/Code/results/figure_captions.csv    |     25 [31m-[m
+ TASK 3.2 + 3.3/Code/results/interpretation.md      |     68 [31m-[m
+ TASK 3.2 + 3.3/Code/results/posthoc_results.csv    |     41 [31m-[m
+ TASK 3.2 + 3.3/Code/results/run_manifest.json      |     91 [31m-[m
+ .../Code/results/sensitivity_analysis.csv          |      9 [31m-[m
+ TASK 3.2 + 3.3/Code/results/summary_results.csv    |      5 [31m-[m
+ TASK 3.2 + 3.3/Code/run_analysis.ps1               |     39 [31m-[m
+ TASK 3.2 + 3.3/Code/test_anova_utils.py            |     70 [31m-[m
+ TASK 3.2 + 3.3/Latex/03_4_wilson_method.tex        |     38 [31m-[m
+ TASK 3.2 + 3.3/Latex/03_5_anova_method.tex         |     84 [31m-[m
+ TASK 3.2 + 3.3/Latex/04_4_wilson.tex               |     48 [31m-[m
+ TASK 3.2 + 3.3/Latex/04_5_anova.tex                |    207 [31m-[m
+ TASK 3.2 + 3.3/Latex/README.md                     |     28 [31m-[m
+ .../__pycache__/generate_assets.cpython-310.pyc    |    Bin [31m1069[m -> [32m0[m bytes
+ .../Latex/figures/anova_ecdf_four_features.pdf     |    Bin [31m48860[m -> [32m0[m bytes
+ .../Latex/figures/anova_ecdf_four_features.png     |    Bin [31m258393[m -> [32m0[m bytes
+ .../Latex/figures/duration_zero_wilson.pdf         |    Bin [31m22119[m -> [32m0[m bytes
+ .../Latex/figures/duration_zero_wilson.png         |    Bin [31m92149[m -> [32m0[m bytes
+ .../Latex/figures/games_howell_heatmaps.pdf        |    Bin [31m31164[m -> [32m0[m bytes
+ .../Latex/figures/games_howell_heatmaps.png        |    Bin [31m283337[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Latex/figures/qq_log_features.pdf   |    Bin [31m71788[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Latex/figures/qq_log_features.png   |    Bin [31m346721[m -> [32m0[m bytes
+ .../Latex/figures/wilson_95ci_five_groups.pdf      |    Bin [31m26506[m -> [32m0[m bytes
+ .../Latex/figures/wilson_95ci_five_groups.png      |    Bin [31m123871[m -> [32m0[m bytes
+ TASK 3.2 + 3.3/Latex/generate_assets.py            |     27 [31m-[m
+ TASK 3.2 + 3.3/Latex/main.aux                      |    165 [31m-[m
+ TASK 3.2 + 3.3/Latex/main.lof                      |     14 [31m-[m
+ TASK 3.2 + 3.3/Latex/main.log                      |    784 [31m-[m
+ TASK 3.2 + 3.3/Latex/main.lot                      |     20 [31m-[m
+ TASK 3.2 + 3.3/Latex/main.out                      |     48 [31m-[m
+ TASK 3.2 + 3.3/Latex/main.toc                      |     52 [31m-[m
+ TASK 3.2 + 3.3/[ANOVA] 3.4_3.5_4.4_4.5_report.pdf  |    Bin [31m559896[m -> [32m0[m bytes
+ .../task34_heatmap_residuals_protocol_type.png     |    Bin [31m132709[m -> [32m0[m bytes
+ .../ket_qua/heatmap_residuals_protocol_type.png    |    Bin [31m112649[m -> [32m0[m bytes
+ .../Code/ket_qua/heatmap_rowpct_protocol_type.png  |    Bin [31m113933[m -> [32m0[m bytes
+ TASK_3_4/Code/ket_qua/protocol_type_expected.csv   |      4 [31m-[m
+ TASK_3_4/Code/ket_qua/protocol_type_observed.csv   |      4 [31m-[m
+ TASK_3_4/Code/ket_qua/protocol_type_residuals.csv  |      4 [31m-[m
+ TASK_3_4/Code/requirements.txt                     |      6 [31m-[m
+ TASK_3_4/Code/task34_chi_square.py                 |    113 [31m-[m
+ TASK_3_4/Code/train_clean.csv                      | 125974 [31m-----------------[m
+ TASK_3_4/Latex/config/preamble.tex                 |     78 [31m-[m
+ TASK_3_4/Latex/config/vn-listings.tex              |      4 [31m-[m
+ TASK_3_4/Latex/figures/task2_boxplots.pdf          |    Bin [31m127754[m -> [32m0[m bytes
+ TASK_3_4/Latex/figures/task2_histograms.pdf        |    Bin [31m15850[m -> [32m0[m bytes
+ TASK_3_4/Latex/figures/task2_labels.pdf            |    Bin [31m12669[m -> [32m0[m bytes
+ .../task34_heatmap_residuals_protocol_type.pdf     |    Bin [31m85164[m -> [32m0[m bytes
+ .../task34_heatmap_residuals_protocol_type.png     |    Bin [31m31582[m -> [32m0[m bytes
+ TASK_3_4/Latex/frontmatter/contributions.tex       |      1 [31m-[m
+ TASK_3_4/Latex/frontmatter/titlepage.tex           |     23 [31m-[m
+ TASK_3_4/Latex/latexmkrc                           |      3 [31m-[m
+ TASK_3_4/Latex/main.tex                            |     50 [31m-[m
+ TASK_3_4/Latex/parts/01_task1_dat_van_de.tex       |     13 [31m-[m
+ .../Latex/parts/02_task1_gioi_thieu_du_lieu.tex    |     63 [31m-[m
+ TASK_3_4/Latex/parts/02_task2_tien_xu_ly.tex       |     84 [31m-[m
+ .../Latex/parts/03_task1_phuong_phap_chung.tex     |      7 [31m-[m
+ TASK_3_4/Latex/parts/03_task31_pearson.tex         |      4 [31m-[m
+ TASK_3_4/Latex/parts/03_task32_wilson.tex          |      4 [31m-[m
+ TASK_3_4/Latex/parts/03_task33_anova.tex           |      4 [31m-[m
+ TASK_3_4/Latex/parts/03_task34_chi_square.tex      |     73 [31m-[m
+ TASK_3_4/Latex/parts/03_task4_logistic.tex         |      4 [31m-[m
+ TASK_3_4/Latex/parts/04_task2_thong_ke_mo_ta.tex   |    121 [31m-[m
+ TASK_3_4/Latex/parts/04_task31_pearson.tex         |      4 [31m-[m
+ TASK_3_4/Latex/parts/04_task32_wilson.tex          |      4 [31m-[m
+ TASK_3_4/Latex/parts/04_task33_anova.tex           |      4 [31m-[m
+ TASK_3_4/Latex/parts/04_task34_chi_square.tex      |     97 [31m-[m
+ TASK_3_4/Latex/parts/04_task4_logistic.tex         |      4 [31m-[m
+ TASK_3_4/Latex/parts/04_task5_thao_luan_chung.tex  |      7 [31m-[m
+ TASK_3_4/Latex/parts/05_task5_ket_luan.tex         |      7 [31m-[m
+ TASK_3_4/Latex/references.tex                      |     66 [31m-[m
+ TASK_3_4/README.md                                 |     83 [31m-[m
+ .../ipython/profile_default/startup/README         |     11 [31m-[m
+ Task_kiem_dinh_2_mau/Latex/README.md               |     34 [31m-[m
+ .../Latex/chapters/chapter3_two_sample.tex         |    158 [31m-[m
+ .../Latex/chapters/chapter4_two_sample.tex         |    322 [31m-[m
+ Task_kiem_dinh_2_mau/Latex/main.aux                |     93 [31m-[m
+ Task_kiem_dinh_2_mau/Latex/main.lof                |      7 [31m-[m
+ Task_kiem_dinh_2_mau/Latex/main.log                |    757 [31m-[m
+ Task_kiem_dinh_2_mau/Latex/main.lot                |      8 [31m-[m
+ Task_kiem_dinh_2_mau/Latex/main.out                |     16 [31m-[m
+ Task_kiem_dinh_2_mau/Latex/main.tex                |     70 [31m-[m
+ Task_kiem_dinh_2_mau/Latex/main.toc                |     16 [31m-[m
+ ...3m \304\221\341\273\213nh 2 m\341\272\253u.pdf" |    Bin [31m925543[m -> [32m0[m bytes
+ Task_kiem_dinh_2_mau/README.md                     |     54 [31m-[m
+ .../test_two_sample_utils.cpython-312.pyc          |    Bin [31m2901[m -> [32m0[m bytes
+ .../__pycache__/two_sample_utils.cpython-312.pyc   |    Bin [31m47300[m -> [32m0[m bytes
+ Task_kiem_dinh_2_mau/execute_notebook.py           |     38 [31m-[m
+ .../figures/comparison/effect_size_forest.png      |    Bin [31m87646[m -> [32m0[m bytes
+ .../figures/comparison/effect_size_forest.svg      |   1552 [31m-[m
+ .../figures/comparison/mean_difference_forest.png  |    Bin [31m123738[m -> [32m0[m bytes
+ .../figures/comparison/mean_difference_forest.svg  |   2093 [31m-[m
+ Task_kiem_dinh_2_mau/figures/count/01_boxplot.png  |    Bin [31m80107[m -> [32m0[m bytes
+ Task_kiem_dinh_2_mau/figures/count/01_boxplot.svg  |   1172 [31m-[m
+ .../figures/count/02_mean_ci95.png                 |    Bin [31m85701[m -> [32m0[m bytes
+ .../figures/count/02_mean_ci95.svg                 |   1546 [31m-[m
+ Task_kiem_dinh_2_mau/figures/count/03_ecdf.png     |    Bin [31m126854[m -> [32m0[m bytes
+ Task_kiem_dinh_2_mau/figures/count/03_ecdf.svg     |   3097 [31m-[m
+ Task_kiem_dinh_2_mau/figures/count/04_qq_plot.png  |    Bin [31m199061[m -> [32m0[m bytes
+ Task_kiem_dinh_2_mau/figures/count/04_qq_plot.svg  |   3990 [31m-[m
+ .../figures/count/05_boundary_mass.png             |    Bin [31m83585[m -> [32m0[m bytes
+ .../figures/count/05_boundary_mass.svg             |   1647 [31m-[m
+ .../figures/srv_rerror_rate/01_boxplot.png         |    Bin [31m75907[m -> [32m0[m bytes
+ .../figures/srv_rerror_rate/01_boxplot.svg         |   1289 [31m-[m
+ .../figures/srv_rerror_rate/02_mean_ci95.png       |    Bin [31m89591[m -> [32m0[m bytes
+ .../figures/srv_rerror_rate/02_mean_ci95.svg       |   1724 [31m-[m
+ .../figures/srv_rerror_rate/03_ecdf.png            |    Bin [31m95074[m -> [32m0[m bytes
+ .../figures/srv_rerror_rate/03_ecdf.svg            |   1876 [31m-[m
+ .../figures/srv_rerror_rate/04_qq_plot.png         |    Bin [31m189893[m -> [32m0[m bytes
+ .../figures/srv_rerror_rate/04_qq_plot.svg         |   4244 [31m-[m
+ .../figures/srv_rerror_rate/05_boundary_mass.png   |    Bin [31m86141[m -> [32m0[m bytes
+ .../figures/srv_rerror_rate/05_boundary_mass.svg   |   1731 [31m-[m
+ .../figures/srv_serror_rate/01_boxplot.png         |    Bin [31m75646[m -> [32m0[m bytes
+ .../figures/srv_serror_rate/01_boxplot.svg         |   1354 [31m-[m
+ .../figures/srv_serror_rate/02_mean_ci95.png       |    Bin [31m82833[m -> [32m0[m bytes
+ .../figures/srv_serror_rate/02_mean_ci95.svg       |   1703 [31m-[m
+ .../figures/srv_serror_rate/03_ecdf.png            |    Bin [31m97866[m -> [32m0[m bytes
+ .../figures/srv_serror_rate/03_ecdf.svg            |   1885 [31m-[m
+ .../figures/srv_serror_rate/04_qq_plot.png         |    Bin [31m167140[m -> [32m0[m bytes
+ .../figures/srv_serror_rate/04_qq_plot.svg         |   4150 [31m-[m
+ .../figures/srv_serror_rate/05_boundary_mass.png   |    Bin [31m86433[m -> [32m0[m bytes
+ .../figures/srv_serror_rate/05_boundary_mass.svg   |   1718 [31m-[m
+ Task_kiem_dinh_2_mau/requirements.txt              |     10 [31m-[m
+ Task_kiem_dinh_2_mau/results/assumption_checks.csv |      4 [31m-[m
+ Task_kiem_dinh_2_mau/results/data_validation.csv   |     18 [31m-[m
+ .../results/descriptive_statistics.csv             |      7 [31m-[m
+ Task_kiem_dinh_2_mau/results/effect_sizes.csv      |      4 [31m-[m
+ Task_kiem_dinh_2_mau/results/figure_captions.csv   |     18 [31m-[m
+ Task_kiem_dinh_2_mau/results/interpretation.md     |     38 [31m-[m
+ Task_kiem_dinh_2_mau/results/run_manifest.json     |     18 [31m-[m
+ .../results/sensitivity_analysis.csv               |      7 [31m-[m
+ Task_kiem_dinh_2_mau/results/summary_results.csv   |      4 [31m-[m
+ .../results/two_sample_results.csv                 |      4 [31m-[m
+ Task_kiem_dinh_2_mau/run_analysis.ps1              |     28 [31m-[m
+ Task_kiem_dinh_2_mau/test_two_sample_utils.py      |     40 [31m-[m
+ Task_kiem_dinh_2_mau/two_sample_analysis.ipynb     |   2818 [31m-[m
+ Task_kiem_dinh_2_mau/two_sample_utils.py           |    657 [31m-[m
+ 448 files changed, 757898 deletions(-)
